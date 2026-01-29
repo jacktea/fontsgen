@@ -72,3 +72,7 @@
 - 该工具基于 OnlyOffice 的开源核心组件。
 - 内部使用了一个 Rust 编写的 Entrypoint (`allfontsgen-wrapper`)，它在调用真正的 `allfontsgen` 之前会负责创建必要的子目录（`fonts`, `font_thumbs`, `x2t`）并清空旧的输出内容。
 - 运行环境基于 `distroless` 镜像，保持了极小的镜像体积和较高的安全性。
+
+## 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 协议。
