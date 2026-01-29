@@ -59,7 +59,7 @@
 - `font_thumbs/`: 包含字体的预览图像（.png）。
 - `x2t/AllFonts.js`: 供 OnlyOffice x2t 模块使用的内部字体元数据。
 
-## 与 Demo 集成
+## 与 office-viewer-core 集成
 
 生成的字体资源通常需要部署到 Web 服务器上，并配置给编辑器和 x2t 模块：
 
